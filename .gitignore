@@ -1,0 +1,28 @@
+# Raw and processed data — never commit datasets
+data/
+!data/.gitkeep
+
+# Parquet / large binary artifacts anywhere in the repo
+*.parquet
+
+# Spark / Hadoop local runtime artifacts
+metastore_db/
+derby.log
+spark-warehouse/
+*.crc
+_SUCCESS
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
